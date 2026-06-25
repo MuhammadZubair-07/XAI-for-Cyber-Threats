@@ -1,0 +1,10 @@
+{
+  "rf_binary": {
+    "mean_fidelity": 0.47224319514172225,
+    "std_fidelity": 0.04907291529282777
+  },
+  "xgb_binary": {
+    "mean_fidelity": 0.3107200643549079,
+    "std_fidelity": 0.08804708545950561
+  }
+}

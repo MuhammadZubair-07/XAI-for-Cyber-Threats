@@ -1,0 +1,141 @@
+{
+  "rf_binary_sensitivity": {
+    "0.01": {
+      "max_drop": 0.015480837473385356,
+      "mean_drop": 0.0006794301441949526,
+      "most_sensitive": "src_bytes"
+    },
+    "0.05": {
+      "max_drop": 0.01463804116394607,
+      "mean_drop": 0.0007638179646522889,
+      "most_sensitive": "src_bytes"
+    },
+    "0.1": {
+      "max_drop": 0.014593683463449247,
+      "mean_drop": 0.0007108051030829378,
+      "most_sensitive": "src_bytes"
+    },
+    "0.2": {
+      "max_drop": 0.014238821859474782,
+      "mean_drop": 0.0007854558673336547,
+      "most_sensitive": "src_bytes"
+    }
+  },
+  "xgb_binary_sensitivity": {
+    "0.01": {
+      "max_drop": 0.08095280340667144,
+      "mean_drop": 0.0012668992019941358,
+      "most_sensitive": "src_bytes"
+    },
+    "0.05": {
+      "max_drop": 0.08286018452803401,
+      "mean_drop": 0.0006989042566082077,
+      "most_sensitive": "src_bytes"
+    },
+    "0.1": {
+      "max_drop": 0.08272711142654365,
+      "mean_drop": 0.0003570253942425735,
+      "most_sensitive": "src_bytes"
+    },
+    "0.2": {
+      "max_drop": 0.08277146912704048,
+      "mean_drop": 0.00025640914677421824,
+      "most_sensitive": "src_bytes"
+    }
+  },
+  "adversarial_fgsm": {
+    "baseline_accuracy": 0.792805180979418,
+    "attacks": {
+      "0.01": {
+        "accuracy": 0.744,
+        "accuracy_drop": 0.048805180979417995,
+        "predictions_flipped": 86,
+        "flip_rate": 0.086
+      },
+      "0.05": {
+        "accuracy": 0.439,
+        "accuracy_drop": 0.353805180979418,
+        "predictions_flipped": 389,
+        "flip_rate": 0.389
+      },
+      "0.1": {
+        "accuracy": 0.315,
+        "accuracy_drop": 0.477805180979418,
+        "predictions_flipped": 513,
+        "flip_rate": 0.513
+      },
+      "0.2": {
+        "accuracy": 0.268,
+        "accuracy_drop": 0.524805180979418,
+        "predictions_flipped": 560,
+        "flip_rate": 0.56
+      },
+      "0.3": {
+        "accuracy": 0.223,
+        "accuracy_drop": 0.569805180979418,
+        "predictions_flipped": 605,
+        "flip_rate": 0.605
+      }
+    }
+  },
+  "xai_consistency": {
+    "rf_binary": {
+      "shap_top_features": [
+        "flag",
+        "logged_in",
+        "dst_host_srv_count",
+        "dst_host_same_srv_rate",
+        "same_srv_rate",
+        "count",
+        "diff_srv_rate",
+        "dst_host_diff_srv_rate",
+        "protocol_type",
+        "dst_host_same_src_port_rate"
+      ]
+    },
+    "xgb_binary": {
+      "shap_top_features": [
+        "src_bytes",
+        "dst_host_srv_count",
+        "dst_bytes",
+        "count",
+        "dst_host_same_src_port_rate",
+        "service",
+        "dst_host_rerror_rate",
+        "dst_host_same_srv_rate",
+        "protocol_type",
+        "dst_host_count"
+      ]
+    },
+    "mlp_binary": {
+      "shap_top_features": [
+        "dst_host_rerror_rate",
+        "logged_in",
+        "srv_serror_rate",
+        "dst_host_serror_rate",
+        "same_srv_rate",
+        "dst_host_srv_count",
+        "srv_rerror_rate",
+        "dst_host_same_srv_rate",
+        "dst_host_count",
+        "rerror_rate"
+      ]
+    }
+  },
+  "rf_binary_fp_fn": {
+    "true_positives": 8020,
+    "true_negatives": 9425,
+    "false_positives": 286,
+    "false_negatives": 4813,
+    "fp_rate": 0.02945113788487252,
+    "fn_rate": 0.37504870256370004
+  },
+  "xgb_binary_fp_fn": {
+    "true_positives": 8759,
+    "true_negatives": 9431,
+    "false_positives": 280,
+    "false_negatives": 4074,
+    "fp_rate": 0.028833281845329743,
+    "fn_rate": 0.3174627912413285
+  }
+}

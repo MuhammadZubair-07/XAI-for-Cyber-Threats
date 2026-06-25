@@ -1,0 +1,63 @@
+{
+  "training_times": {
+    "rf_binary": 9.144858598709106,
+    "xgb_binary": 2.678574800491333,
+    "mlp_binary": 46.64986991882324,
+    "rf_multi": 8.684070110321045,
+    "xgb_multi": 11.649407386779785,
+    "mlp_multi": 43.196335554122925
+  },
+  "model_configs": {
+    "random_forest": {
+      "name": "Random Forest",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 25,
+        "min_samples_split": 5,
+        "min_samples_leaf": 2,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": -1,
+        "class_weight": "balanced"
+      }
+    },
+    "xgboost": {
+      "name": "XGBoost",
+      "params": {
+        "n_estimators": 200,
+        "max_depth": 10,
+        "learning_rate": 0.1,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "min_child_weight": 3,
+        "gamma": 0.1,
+        "random_state": 42,
+        "eval_metric": "mlogloss",
+        "use_label_encoder": false,
+        "n_jobs": -1
+      }
+    },
+    "mlp": {
+      "name": "MLP (Deep Neural Network)",
+      "params": {
+        "hidden_layers": [
+          128,
+          64,
+          32
+        ],
+        "dropout_rate": 0.3,
+        "learning_rate": 0.001,
+        "epochs": 50,
+        "batch_size": 256
+      }
+    }
+  },
+  "models_trained": [
+    "rf_binary",
+    "xgb_binary",
+    "mlp_binary",
+    "rf_multi",
+    "xgb_multi",
+    "mlp_multi"
+  ]
+}
